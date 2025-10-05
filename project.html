@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About Me - Atharva</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #121212;
+      color: #e0e0e0;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background-color: #1f1f1f;
+      padding: 15px;
+      box-shadow: 0 0 5px #555;
+      z-index: 1000;
+    }
+
+    header a {
+      color: #e0e0e0;
+      text-decoration: none;
+      margin: 10px;
+      font-weight: bold;
+      transition: transform 0.2s;
+    }
+
+    header a:hover {
+      color: #ffcc00;
+      transform: translateY(-3px);
+    }
+
+    .about {
+      background-color: #1a1a1a;
+      margin: 30px auto;
+      width: 80%;
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      box-shadow: 0 0 10px #333;
+    }
+
+    .about img {
+      width: 200px;
+      height: 200px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 0 10px #555;
+    }
+
+    .about-text {
+      max-width: 400px;
+      text-align: left;
+    }
+
+    h1 {
+      color: #ffcc00;
+      font-size: 2em;
+    }
+
+    h2 {
+      color: #00cccc;
+      margin-top: 40px;
+    }
+
+    .projects {
+      background-color: #1a1a1a;
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .project {
+      background-color: #2a2a2a;
+      border-radius: 15px;
+      padding: 25px;
+      margin: 10px 0;
+      box-shadow: 0 0 10px #444;
+      width: 90%;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 300px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px #555;
+    }
+
+    .project img {
+      width: 250px;
+      height: auto;
+      border-radius: 10px;
+      margin-top: 15px;
+      box-shadow: 0 0 10px #333;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 10px;
+      background-color: #1f1f1f;
+      box-shadow: 0 -2px 5px #333;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#home-top">Home</a>
+    <a href="#about-section">About Me</a>
+    <a href="#projects-section">Projects</a>
+    <a href="#contact-section">Contact</a>
+  </header>
+
+  
+  <section id="home-top"> 
+    <div class="about">
+      <div class="about-text">
+        <h1 id="about-section">Hey, I'm Atharva!</h1> 
+        <p>I'm 18 and really into web stuff—HTML, CSS, a bit of JavaScript. I like building small projects and seeing how code comes to life.</p>
+        <p>Currently studying computer science in <b>Scaler School of Technology</b></p>
+        <p>minecraft reference</p>
+        <p>/set world spawn-Maharastra</p>
+        <p><b>Satara</b></p>
+        <p><b>COORDS</b></p>
+        <p>Latitude: 17° 41' 9.20" N</p>
+        <p>Longitude: 73° 59' 35.99" E</p>
+      </div>
+      <img src="portfolio pic.JPG" alt="Atharva Photo">
+    </div>
+  </section>
+
+  <section id="about-section">
+  </section>
+
+  <section id="projects-section">
+    <div class="projects">
+      <h2>💻 My Projects</h2>
+
+      <div class="project">
+        <h3>Project 1: 🔺 Shapes</h3>
+        <p>This project focuses on creating different geometric shapes using only CSS — squares, circles, triangles, and more!</p>
+        <img src="shape.png" alt="shape pic loading...">
+      </div>
+
+      <div class="project">
+        <h3>Project 2: 🎨 My First CSS Animation</h3>
+        <p>This project shows my first CSS animation experiment.</p>
+        <img src="css animation.gif" alt="CSS Animation Image">
+      </div>
+
+      <div class="project">
+        <h3>Project 3: 🌙 Moon Image Example</h3>
+        <p>This project focusses on creating a moon orbiting earth using css animation.</p>
+        <img src="moon.gif" alt="Moon Image">
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section id="contact-section">
+    <footer>
+      <p>Made by Atharva </p>
+      <p>Roll-10654</p>
+      <p>Phone number-7976947426</p>
+      <p>Email-atharva.25bcs10654@sst.scaler.com   </p>
+    </footer>
+  </section>
+
+</body>
+</html>
